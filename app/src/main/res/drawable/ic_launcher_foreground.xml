@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A phone with sound waves on both sides. 108dp canvas, art inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- phone body -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M46,32h16a4,4 0 0 1 4,4v36a4,4 0 0 1 -4,4h-16a4,4 0 0 1 -4,-4v-36a4,4 0 0 1 4,-4z" />
+    <!-- screen -->
+    <path android:fillColor="#5B3FA8"
+        android:pathData="M46,37h16v30h-16z" />
+    <!-- music note on screen -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M55,42v12.5a3,3 0 1 1 -2,-2.8v-11.7l6,1.5v3z" />
+    <!-- waves -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M36,46a10,10 0 0 0 0,16 M30,41a17,17 0 0 0 0,26 M72,46a10,10 0 0 1 0,16 M78,41a17,17 0 0 1 0,26" />
+</vector>
